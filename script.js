@@ -35,21 +35,20 @@ document.querySelectorAll("[data-open-home]").forEach((el) => {
       history.replaceState(null, "", window.location.pathname);
       window.scrollTo({ top: 0, behavior: "smooth" });
     } else {
-      window.location.href = "index.html";
+      window.location.href = "/";
     }
   });
 });
 
-// Nav links that scroll to a section (e.g. "Mijn projecten"). When that
-// section is not on the current page, go to it on the homepage instead.
-document.querySelectorAll("[data-scroll-to]").forEach((button) => {
-  button.addEventListener("click", () => {
-    const id = button.dataset.scrollTo;
+// Nav links that scroll to a section (e.g. "Mijn projecten"). They are real
+// links (href="/#projects") so search engines can follow them. When the
+// section is on the current page, scroll smoothly instead of reloading.
+document.querySelectorAll("[data-scroll-to]").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    const id = link.dataset.scrollTo;
     const target = document.getElementById(id);
-    if (!target) {
-      window.location.href = `index.html#${id}`;
-      return;
-    }
+    if (!target) return; // follow the href to the homepage section
+    event.preventDefault();
     history.replaceState(null, "", `#${id}`);
     target.scrollIntoView({ behavior: "smooth", block: "start" });
   });
@@ -57,8 +56,9 @@ document.querySelectorAll("[data-scroll-to]").forEach((button) => {
 
 // Back button on a project page returns to where the visitor came from on
 // this site (homepage or projects.html), or to all projects otherwise.
-document.querySelectorAll("[data-back-to-projects]").forEach((button) => {
-  button.addEventListener("click", () => {
+document.querySelectorAll("[data-back-to-projects]").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
     const cameFromSite =
       document.referrer &&
       new URL(document.referrer).origin === window.location.origin;

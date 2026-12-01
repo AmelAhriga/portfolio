@@ -2122,3 +2122,44 @@ body::before {
   }
 
 }
+
+/* SEO iteratie 2: real links instead of buttons + project links in footer */
+a.brand,
+a.back-button {
+  text-decoration: none;
+  color: inherit;
+}
+
+.site-nav a {
+  text-decoration: none;
+}
+
+.projects-intro {
+  max-width: 46rem;
+  margin-top: 1rem;
+}
+
+.footer-projects {
+  margin-top: 3.5rem;
+}
+
+.footer-projects ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-projects a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 250ms ease;
+}
+
+.footer-projects a:hover,
+.footer-projects a:focus-visible,
+.footer-projects a[aria-current="page"] {
+  color: var(--text);
+}

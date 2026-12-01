@@ -3,6 +3,11 @@
 // data-i18n-aria (aria-label) to point to a key below.
 const translations = {
   nl: {
+    "footer.projects": "Alle projecten",
+    "footer.allProjects": "Overzicht van al mijn projecten",
+    "projects.intro": "Een overzicht van al mijn projecten in UX/UI-design, webdesign, fotografie en 3D-design: van onderzoek, wireframes en prototypes in Figma tot productfotografie en 3D-renders.",
+    "cloud.h1": "Sweet Cloud",
+    "next.protoAlt": "Schermontwerp van de nieuwe NEXT-website in het klikbare prototype.",
     "ll.mmEyebrow": "Analyse",
     "ll.mmTitle": "De bestaande site in kaart.",
     "ll.mm": "We begonnen met een mindmap van de huidige website. Vanuit de homepage brachten we alle pagina's en onderdelen in kaart, zoals Wie zijn wij, Hoe kunt u helpen, Nieuws en events, Partners en Contact, en ook de digitale toegankelijkheid en het team met diensten als AnyReader en AnySurfer. Zo zagen we hoeveel informatie er was, waar ze verspreid stond en wat we zeker moesten behouden.",
@@ -44,7 +49,7 @@ const translations = {
     "ll.note": "Groepswerk voor school, niet in opdracht van Licht & Liefde.",
     "row.licht-en-liefde.text": "Een nieuw ontwerp voor de website van Licht & Liefde, als groepswerk.",
     "row.licht-en-liefde.kind": "UI-design",
-    "next.lead": "Een schoolopdracht in groep waarin we een nieuwe website ontwierpen voor NEXT, een organisatie in Nijlen die jongeren uit het secundair begeleidt die tijdelijk niet naar school kunnen gaan of dreigen uit te vallen.",
+    "next.lead": "Een schoolopdracht in groep waarin we een nieuwe website ontwierpen voor NEXT, een organisatie in Nijlen die jongeren uit het secundair begeleidt die tijdelijk niet naar school kunnen gaan of dreigen uit te vallen. Voor NEXT deden we onderzoek, werkten we de branding en het logo uit en ontwierpen we de website in Figma.",
     "next.note": "Groepswerk voor school, ontworpen voor de organisatie NEXT.",
     "next.protoHint": "Een klikbare desktopversie van het eindontwerp. Gebruik het menu bovenaan of de knoppen om naar een andere pagina te gaan, en scroll om de hele pagina te zien.",
     "next.protoAlt": "Hi-fi ontwerp van de NEXT-website.",
@@ -91,7 +96,7 @@ const translations = {
     "next.pagesAlt": "De vijf hi-fi pagina's van de NEXT-website naast elkaar: Home, Voor wie, Werking, Ons team en Contact, in groen, geel en crème.",
     "row.next.text": "Onderzoek, branding en websiteontwerp voor NEXT, als groepswerk.",
     "row.next.kind": "UI-design",
-    "meta.next.title": "Project NEXT | Onderzoek, branding en websiteontwerp in Figma",
+    "meta.next.title": "Project NEXT | Onderzoek, branding en webdesign in Figma",
     "meta.next.description": "Groepsproject: onderzoek, branding, logo en een websiteontwerp in Figma voor NEXT, een organisatie die jongeren begeleidt.",
     "cloud.counterLabel": "De machine in 3D",
     "cloud.counterAlt": "Close-up van de toonbank in de Sweet Cloud-truck met de zelf gemodelleerde roze suikerspinmachine, suikerspinnen in pastelkleuren, stokjes en een kassa.",
@@ -212,7 +217,7 @@ const translations = {
     "home.eyebrow": "Portfolio",
     "home.subtitle": "Student Digital Experience Design",
     "home.intro":
-      "Ik creëer doordachte visuele ervaringen, van fotografie en UX/UI-design tot 3D. Hieronder vind je een selectie van mijn projecten.",
+      "Welkom op mijn portfolio. Als student Digital Experience Design creëer ik doordachte visuele ervaringen, van UX/UI-design en webdesign tot fotografie en 3D-design. Hieronder vind je een selectie van mijn projecten.",
     "about.eyebrow": "Over mij",
     "about.text":
       "Mijn passie ligt bij design, creativiteit en digitale ervaringen. Ik vind het leuk om ideeën om te zetten in sterke visuele concepten, van <em class=\"hl-xd\">UX/UI en branding</em> tot <em class=\"hl-photo\">fotografie</em> en <em class=\"hl-3d\">3D</em>. Daarbij combineer ik graag creativiteit met technologie om projecten te maken die niet alleen mooi zijn, maar ook goed werken.",
@@ -299,7 +304,7 @@ const translations = {
     "card.cloud.tagsAria": "Vaardigheden in het 3D Design-project",
 
     "saphir.lead":
-      "Een modecontentproject gericht op een verzorgde visuele identiteit in fotografie, sociale media, websitecontent en productpresentatie.",
+      "Voor de modewebshop BYSAPHIR.COM maakte ik de productfotografie en beheerde ik de producten in Shopify. Een modecontentproject gericht op een verzorgde visuele identiteit in fotografie, sociale media, websitecontent en productpresentatie.",
     "saphir.shortDesc":
       "Een eigentijds modeproject dat contentcreatie en digitale presentatie combineert voor een elegante online merkervaring.",
     "saphir.role": "Fotograaf, contentcreator, visual curator en productcontentmanager.",
@@ -410,6 +415,11 @@ const translations = {
   },
 
   fr: {
+    "footer.projects": "Tous les projets",
+    "footer.allProjects": "Aperçu de tous mes projets",
+    "projects.intro": "Un aperçu de tous mes projets en design UX/UI, webdesign, photographie et design 3D : de la recherche, des wireframes et des prototypes dans Figma à la photographie de produits et aux rendus 3D.",
+    "cloud.h1": "Sweet Cloud",
+    "next.protoAlt": "Écran du nouveau site de NEXT dans le prototype cliquable.",
     "ll.mmEyebrow": "Analyse",
     "ll.mmTitle": "Cartographier le site existant.",
     "ll.mm": "Nous avons commencé par une mindmap du site actuel. À partir de la page d'accueil, nous avons répertorié toutes les pages et rubriques, comme Wie zijn wij, Hoe kunt u helpen, Nieuws en events, Partners et Contact, ainsi que l'accessibilité numérique et l'équipe avec des services comme AnyReader et AnySurfer. Cela nous a montré la quantité d'informations, où elles étaient dispersées et ce qu'il fallait absolument garder.",
@@ -451,7 +461,7 @@ const translations = {
     "ll.note": "Travail de groupe pour l'école, non commandé par Licht & Liefde.",
     "row.licht-en-liefde.text": "Un nouveau design pour le site de Licht & Liefde, en travail de groupe.",
     "row.licht-en-liefde.kind": "UI design",
-    "next.lead": "Un projet d'école en groupe dans lequel nous avons conçu un nouveau site pour NEXT, une organisation à Nijlen qui accompagne des jeunes du secondaire qui ne peuvent temporairement pas aller à l'école ou risquent de décrocher.",
+    "next.lead": "Un projet d'école en groupe dans lequel nous avons conçu un nouveau site pour NEXT, une organisation à Nijlen qui accompagne des jeunes du secondaire qui ne peuvent temporairement pas aller à l'école ou risquent de décrocher. Pour NEXT, nous avons fait la recherche, développé le branding et le logo et conçu le site dans Figma.",
     "next.note": "Travail de groupe pour l'école, conçu pour l'organisation NEXT.",
     "next.protoHint": "Une version desktop cliquable du design final. Utilisez le menu en haut ou les boutons pour changer de page, et faites défiler pour voir toute la page.",
     "next.protoAlt": "Design hi-fi du site de NEXT.",
@@ -619,7 +629,7 @@ const translations = {
     "home.eyebrow": "Portfolio",
     "home.subtitle": "Étudiante en Digital Experience Design",
     "home.intro":
-      "Je crée des expériences visuelles réfléchies, de la photographie et du design UX/UI à la 3D. Tu trouveras ci-dessous une sélection de mes projets.",
+      "Bienvenue sur mon portfolio. En tant qu'étudiante en Digital Experience Design, je crée des expériences visuelles réfléchies, du design UX/UI et du webdesign à la photographie et au design 3D. Tu trouveras ci-dessous une sélection de mes projets.",
     "about.eyebrow": "À propos",
     "about.text":
       "Ma passion, c'est le design, la créativité et les expériences digitales. J'aime transformer des idées en concepts visuels forts, de <em class=\"hl-xd\">l'UX/UI et du branding</em> à <em class=\"hl-photo\">la photographie</em> et <em class=\"hl-3d\">la 3D</em>. J'aime combiner créativité et technologie pour créer des projets qui ne sont pas seulement beaux, mais qui fonctionnent aussi bien.",
@@ -706,7 +716,7 @@ const translations = {
     "card.cloud.tagsAria": "Compétences du projet Design 3D",
 
     "saphir.lead":
-      "Un projet de contenu mode centré sur la création d'une identité visuelle soignée à travers la photographie, les réseaux sociaux, le contenu web et la présentation des produits.",
+      "Pour l'e-shop de mode BYSAPHIR.COM, j'ai réalisé la photographie de produits et géré les produits dans Shopify. Un projet de contenu mode centré sur la création d'une identité visuelle soignée à travers la photographie, les réseaux sociaux, le contenu web et la présentation des produits.",
     "saphir.shortDesc":
       "Un projet de mode contemporain qui combine création de contenu et présentation digitale pour une expérience de marque élégante en ligne.",
     "saphir.role":

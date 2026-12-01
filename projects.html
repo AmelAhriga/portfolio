@@ -43,6 +43,76 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Projecten | UX/UI-design, Fotografie & 3D - Amel Ahriga",
+  "description": "Bekijk al mijn projecten: UX/UI-design, websites, productfotografie en 3D-design van Amel Ahriga.",
+  "url": "https://portfolio-amel-xd.vercel.app/projects.html",
+  "inLanguage": "nl-BE",
+  "author": {
+    "@type": "Person",
+    "@id": "https://portfolio-amel-xd.vercel.app/#amel",
+    "name": "Amel Ahriga",
+    "url": "https://portfolio-amel-xd.vercel.app/",
+    "jobTitle": "Student Digital Experience Design",
+    "knowsAbout": [
+      "UX/UI-design",
+      "Webdesign",
+      "Fotografie",
+      "3D-design",
+      "Figma",
+      "Blender"
+    ],
+    "affiliation": {
+      "@type": "EducationalOrganization",
+      "name": "Thomas More"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/amel-ahriga",
+      "https://github.com/AmelAhriga"
+    ]
+  },
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "BYSAPHIR.COM",
+      "url": "https://portfolio-amel-xd.vercel.app/bysaphir.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "RevivaSport",
+      "url": "https://portfolio-amel-xd.vercel.app/revivasport.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Sweet Cloud",
+      "url": "https://portfolio-amel-xd.vercel.app/sweet-cloud.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Licht & Liefde",
+      "url": "https://portfolio-amel-xd.vercel.app/licht-en-liefde.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Project NEXT",
+      "url": "https://portfolio-amel-xd.vercel.app/next.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Habit Tracker",
+      "url": "https://portfolio-amel-xd.vercel.app/habit-tracker.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Soumy Gold",
+      "url": "https://portfolio-amel-xd.vercel.app/soumy-gold.html"
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
@@ -51,32 +121,29 @@
     <!-- End Google Tag Manager (noscript) -->
     <div class="page-shell">
       <header class="site-header">
-        <button
-          class="brand"
-          type="button"
-          data-open-home
+        <a class="brand" href="/" data-open-home
           aria-label="Amel Ahriga, home"
         >
           <span class="brand-name">Amel Ahriga</span>
-        </button>
+        </a>
         <div class="header-right">
           <nav
             class="site-nav"
             aria-label="Hoofdnavigatie"
             data-i18n-aria="nav.aria"
           >
-            <button type="button" data-open-home data-i18n="nav.home">
+            <a href="/" data-open-home data-i18n="nav.home">
               Home
-            </button>
-            <button type="button" data-scroll-to="projects" data-i18n="nav.projects">
+            </a>
+            <a href="/#projects" data-scroll-to="projects" data-i18n="nav.projects">
               Mijn projecten
-            </button>
-            <button type="button" data-scroll-to="skills" data-i18n="nav.tools">
+            </a>
+            <a href="/#skills" data-scroll-to="skills" data-i18n="nav.tools">
               Tools
-            </button>
-            <button type="button" data-scroll-to="contact" data-i18n="nav.contact">
+            </a>
+            <a href="/#contact" data-scroll-to="contact" data-i18n="nav.contact">
               Contact
-            </button>
+            </a>
           </nav>
           <div
             class="lang-switch"
@@ -100,6 +167,9 @@
             <div class="section-heading">
               <p class="eyebrow" data-i18n="work.eyebrow">Werk</p>
               <h1 data-i18n="projects.title">Al mijn projecten</h1>
+              <p class="section-text projects-intro" data-i18n="projects.intro">
+                Een overzicht van al mijn projecten in UX/UI-design, webdesign, fotografie en 3D-design: van onderzoek, wireframes en prototypes in Figma tot productfotografie en 3D-renders.
+              </p>
             </div>
             <p class="work-heading-meta">
               <span class="work-heading-total">(07)</span>
@@ -126,7 +196,7 @@
               <a class="project-tile project-tile-xd reveal" href="revivasport.html">
                 <div class="project-tile-media">
                   <img
-                    src="image/revivasport.png"
+                    src="image/revivasport.jpg"
                     alt="Homepage van het RevivaSport-websiteontwerp met de slogan Stay safe, train smarter."
                     data-i18n-alt="card.reviva.alt"
                     loading="lazy"
@@ -158,7 +228,7 @@
               <a class="project-tile project-tile-xd reveal" href="licht-en-liefde.html">
                 <div class="project-tile-media">
                   <img
-                    src="image/licht-en-liefde.png"
+                    src="image/licht-en-liefde.jpg"
                     alt="Homepage van het nieuwe Licht &amp; Liefde-ontwerp met de titel Autonomie boven hulp, een korte uitleg over het netwerk en een foto van een vrouw met een zonnebril."
                     data-i18n-alt="ll.alt"
                     loading="lazy"
@@ -271,6 +341,20 @@
             </li>
           </ul>
         </div>
+
+        <nav class="footer-projects" aria-label="Alle projecten" data-i18n-aria="footer.projects">
+          <p class="eyebrow" data-i18n="footer.projects">Alle projecten</p>
+          <ul>
+              <li><a href="projects.html" data-i18n="footer.allProjects">Overzicht van al mijn projecten</a></li>
+              <li><a href="bysaphir.html">BYSAPHIR.COM</a></li>
+              <li><a href="revivasport.html">RevivaSport</a></li>
+              <li><a href="sweet-cloud.html">Sweet Cloud</a></li>
+              <li><a href="licht-en-liefde.html">Licht &amp; Liefde</a></li>
+              <li><a href="next.html">Project NEXT</a></li>
+              <li><a href="habit-tracker.html">Habit Tracker</a></li>
+              <li><a href="soumy-gold.html">Soumy Gold</a></li>
+          </ul>
+        </nav>
 
         <div class="footer-bottom">
           <span>© <span data-year>2026</span> Amel Ahriga</span>

@@ -25,13 +25,13 @@
     <meta property="og:title" content="RevivaSport | Website-ontwerp in Figma voor een sportmerk" />
     <meta property="og:description" content="Ontwerp van een klikbare website voor het sportmerk RevivaSport, gemaakt in Figma. Een UX/UI-project van Amel Ahriga." />
     <meta property="og:url" content="https://portfolio-amel-xd.vercel.app/revivasport.html" />
-    <meta property="og:image" content="https://portfolio-amel-xd.vercel.app/image/revivasport.png" />
-    <meta property="og:image:secure_url" content="https://portfolio-amel-xd.vercel.app/image/revivasport.png" />
+    <meta property="og:image" content="https://portfolio-amel-xd.vercel.app/image/revivasport.jpg" />
+    <meta property="og:image:secure_url" content="https://portfolio-amel-xd.vercel.app/image/revivasport.jpg" />
     <meta property="og:image:alt" content="Project RevivaSport van Amel Ahriga" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="RevivaSport | Website-ontwerp in Figma voor een sportmerk" />
     <meta name="twitter:description" content="Ontwerp van een klikbare website voor het sportmerk RevivaSport, gemaakt in Figma. Een UX/UI-project van Amel Ahriga." />
-    <meta name="twitter:image" content="https://portfolio-amel-xd.vercel.app/image/revivasport.png" />
+    <meta name="twitter:image" content="https://portfolio-amel-xd.vercel.app/image/revivasport.jpg" />
     <meta name="twitter:image:alt" content="Project RevivaSport van Amel Ahriga" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,6 +40,45 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "RevivaSport",
+  "headline": "RevivaSport | Website-ontwerp in Figma voor een sportmerk",
+  "description": "Ontwerp van een klikbare website voor het sportmerk RevivaSport, gemaakt in Figma. Een UX/UI-project van Amel Ahriga.",
+  "url": "https://portfolio-amel-xd.vercel.app/revivasport.html",
+  "inLanguage": "nl-BE",
+  "author": {
+    "@type": "Person",
+    "@id": "https://portfolio-amel-xd.vercel.app/#amel",
+    "name": "Amel Ahriga",
+    "url": "https://portfolio-amel-xd.vercel.app/",
+    "jobTitle": "Student Digital Experience Design",
+    "knowsAbout": [
+      "UX/UI-design",
+      "Webdesign",
+      "Fotografie",
+      "3D-design",
+      "Figma",
+      "Blender"
+    ],
+    "affiliation": {
+      "@type": "EducationalOrganization",
+      "name": "Thomas More"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/amel-ahriga",
+      "https://github.com/AmelAhriga"
+    ]
+  },
+  "image": "https://portfolio-amel-xd.vercel.app/image/revivasport.jpg",
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "url": "https://portfolio-amel-xd.vercel.app/projects.html"
+  }
+}
+    </script>
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
@@ -48,32 +87,29 @@
     <!-- End Google Tag Manager (noscript) -->
     <div class="page-shell">
       <header class="site-header">
-        <button
-          class="brand"
-          type="button"
-          data-open-home
+        <a class="brand" href="/" data-open-home
           aria-label="Amel Ahriga, home"
         >
           <span class="brand-name">Amel Ahriga</span>
-        </button>
+        </a>
         <div class="header-right">
           <nav
             class="site-nav"
             aria-label="Hoofdnavigatie"
             data-i18n-aria="nav.aria"
           >
-            <button type="button" data-open-home data-i18n="nav.home">
+            <a href="/" data-open-home data-i18n="nav.home">
               Home
-            </button>
-            <button type="button" data-scroll-to="projects" data-i18n="nav.projects">
+            </a>
+            <a href="/#projects" data-scroll-to="projects" data-i18n="nav.projects">
               Mijn projecten
-            </button>
-            <button type="button" data-scroll-to="skills" data-i18n="nav.tools">
+            </a>
+            <a href="/#skills" data-scroll-to="skills" data-i18n="nav.tools">
               Tools
-            </button>
-            <button type="button" data-scroll-to="contact" data-i18n="nav.contact">
+            </a>
+            <a href="/#contact" data-scroll-to="contact" data-i18n="nav.contact">
               Contact
-            </button>
+            </a>
           </nav>
           <div
             class="lang-switch"
@@ -97,14 +133,11 @@
           class="project-detail section"
           data-project-view="revivasport"
         >
-          <button
-            class="back-button"
-            type="button"
-            data-back-to-projects
+          <a class="back-button" href="projects.html" data-back-to-projects
             data-i18n="common.back"
           >
             ← Terug
-          </button>
+          </a>
 
           <div class="detail-hero reveal is-visible">
             <div class="detail-copy">
@@ -132,7 +165,7 @@
             </div>
             <div class="detail-image-frame">
               <img
-                src="image/revivasport.png"
+                src="image/revivasport.jpg"
                 alt="Homepage van het RevivaSport-websiteontwerp met navigatie, de slogan Stay safe, train smarter en een sportfoto."
                 data-i18n-alt="reviva.alt"
               />
@@ -234,7 +267,7 @@
             </div>
             <div class="detail-gallery detail-gallery-boards">
               <figure class="gallery-card gallery-visual">
-                <img
+                <img loading="lazy"
                   src="image/revivasport-moodboard.jpg"
                   alt="Moodboard van RevivaSport met groene kleurvlakken, sportbeelden, limoenen en woorden als Confidence, Recovery en Focus."
                   data-i18n-alt="reviva.moodboardAlt"
@@ -245,8 +278,8 @@
                 </figcaption>
               </figure>
               <figure class="gallery-card gallery-visual">
-                <img
-                  src="image/revivasport-brandsheet.png"
+                <img loading="lazy"
+                  src="image/revivasport-brandsheet.jpg"
                   alt="Brandsheet van RevivaSport met het vlinderlogo in kleur, zwart-wit en als icoon, het kleurenpalet, de typografie en de slogan."
                   data-i18n-alt="reviva.brandsheetAlt"
                 />
@@ -256,7 +289,7 @@
                 </figcaption>
               </figure>
               <figure class="gallery-card gallery-visual">
-                <img
+                <img loading="lazy"
                   src="image/revivasport-logo-concept.png"
                   alt="Eerste logoconcept RecoverySport: een lijntekening van een vliegende vogel met de naam op een lint, als primair logo en als icoon."
                   data-i18n-alt="reviva.logoConceptAlt"
@@ -267,8 +300,8 @@
                 </figcaption>
               </figure>
               <figure class="gallery-card gallery-visual">
-                <img
-                  src="image/revivasport-logo-variations.png"
+                <img loading="lazy"
+                  src="image/revivasport-logo-variations.jpg"
                   alt="Varianten van het RevivaSport-vlinderlogo in verschillende combinaties van groen, blauw, roze en goud."
                   data-i18n-alt="reviva.logoVariationsAlt"
                 />
@@ -278,12 +311,12 @@
                 </figcaption>
               </figure>
               <figure class="gallery-card gallery-visual gallery-span">
-                <img
+                <img loading="lazy"
                   src="image/revivasport-wireframes-lofi.png"
                   alt="Low-fi wireframes van RevivaSport: succesverhalen, een verhaal schrijven, hoe voel je je vandaag, waarom en een herinnering met kalender."
                   data-i18n-alt="reviva.wireframesAlt"
                 />
-                <img
+                <img loading="lazy"
                   src="image/revivasport-wireframes-lofi-2.png"
                   alt="Low-fi wireframes van RevivaSport: een account aanmaken en een profielpagina met accountinformatie en persoonlijke gegevens."
                   data-i18n-alt="reviva.wireframes2Alt"
@@ -352,6 +385,20 @@
             </li>
           </ul>
         </div>
+
+        <nav class="footer-projects" aria-label="Alle projecten" data-i18n-aria="footer.projects">
+          <p class="eyebrow" data-i18n="footer.projects">Alle projecten</p>
+          <ul>
+              <li><a href="projects.html" data-i18n="footer.allProjects">Overzicht van al mijn projecten</a></li>
+              <li><a href="bysaphir.html">BYSAPHIR.COM</a></li>
+              <li><a href="revivasport.html" aria-current="page">RevivaSport</a></li>
+              <li><a href="sweet-cloud.html">Sweet Cloud</a></li>
+              <li><a href="licht-en-liefde.html">Licht &amp; Liefde</a></li>
+              <li><a href="next.html">Project NEXT</a></li>
+              <li><a href="habit-tracker.html">Habit Tracker</a></li>
+              <li><a href="soumy-gold.html">Soumy Gold</a></li>
+          </ul>
+        </nav>
 
         <div class="footer-bottom">
           <span>© <span data-year>2026</span> Amel Ahriga</span>
