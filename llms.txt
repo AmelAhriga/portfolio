@@ -1,0 +1,24 @@
+# Amel Ahriga
+
+> Portfolio van Amel Ahriga, student Digital Experience Design aan Thomas More. UX/UI-design, webdesign, productfotografie en 3D-design (Blender). Op zoek naar een stage. Taal: Nederlands, met een Franse versie.
+
+## Over mij
+
+- [Homepage](https://portfolio-amel-xd.vercel.app/): wie ik ben, drie uitgelichte projecten, tools en veelgestelde vragen
+- [Alle projecten](https://portfolio-amel-xd.vercel.app/projects.html): overzicht van mijn zeven projecten
+
+## Projecten
+
+- [BYSAPHIR.COM](https://portfolio-amel-xd.vercel.app/bysaphir.html): productfotografie en productbeheer in Shopify voor een modewebshop
+- [Sweet Cloud](https://portfolio-amel-xd.vercel.app/sweet-cloud.html): 3D-wereld in Blender voor een foodtruck met veganistische suikerspinnen
+- [Licht & Liefde](https://portfolio-amel-xd.vercel.app/licht-en-liefde.html): groepsproject, herontwerp van een website met card sorting, usertests en toegankelijkheid (WCAG)
+- [RevivaSport](https://portfolio-amel-xd.vercel.app/revivasport.html): klikbare website voor een sportmerk, ontworpen in Figma
+- [Project NEXT](https://portfolio-amel-xd.vercel.app/next.html): groepsproject, onderzoek, branding, logo en websiteontwerp in Figma voor een organisatie die jongeren begeleidt
+- [Habit Tracker](https://portfolio-amel-xd.vercel.app/habit-tracker.html): mobiele webapp om gewoontes bij te houden, gebouwd met HTML en CSS
+- [Soumy Gold](https://portfolio-amel-xd.vercel.app/soumy-gold.html): luxe skincareproject met productfotografie, branding en creative direction
+
+## Contact
+
+- E-mail: amel.ahriga2006@gmail.com
+- LinkedIn: https://www.linkedin.com/in/amel-ahriga
+- GitHub: https://github.com/AmelAhriga

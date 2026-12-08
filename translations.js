@@ -3,6 +3,16 @@
 // data-i18n-aria (aria-label) to point to a key below.
 const translations = {
   nl: {
+    "faq.eyebrow": "FAQ",
+    "faq.title": "Veelgestelde vragen",
+    "faq.q1": "Wie is Amel Ahriga?",
+    "faq.a1": "Ik ben Amel Ahriga, student Digital Experience Design aan Thomas More. Ik ontwerp websites en apps (UX/UI), maak productfotografie en bouw 3D-werelden in Blender. Ik ben op zoek naar een stage.",
+    "faq.q2": "Welke projecten staan in dit portfolio?",
+    "faq.a2": "Zeven projecten: BYSAPHIR.COM (fotografie en Shopify voor een modewebshop), Sweet Cloud (3D-wereld voor een suikerspin-foodtruck), Licht & Liefde (herontwerp van een website, groepswerk), RevivaSport (klikbare website in Figma), Project NEXT (branding en websiteontwerp, groepswerk), Habit Tracker (mobiele webapp in HTML en CSS) en Soumy Gold (productfotografie en branding voor skincare).",
+    "faq.q3": "Met welke tools werk ik?",
+    "faq.a3": "Voor design gebruik ik Figma. Voor beeld werk ik met Photoshop, Illustrator en Lightroom, en voor 3D met Blender. Websites bouw ik met HTML, CSS, JavaScript, Webflow en Shopify, en apps met React Native.",
+    "faq.q4": "Hoe kan je contact met mij opnemen?",
+    "faq.a4": "Stuur een mail naar amel.ahriga2006@gmail.com of stuur me een bericht op LinkedIn. De links staan onderaan deze pagina.",
     "footer.projects": "Alle projecten",
     "footer.allProjects": "Overzicht van al mijn projecten",
     "projects.intro": "Een overzicht van al mijn projecten in UX/UI-design, webdesign, fotografie en 3D-design: van onderzoek, wireframes en prototypes in Figma tot productfotografie en 3D-renders.",
@@ -217,7 +227,7 @@ const translations = {
     "home.eyebrow": "Portfolio",
     "home.subtitle": "Student Digital Experience Design",
     "home.intro":
-      "Welkom op mijn portfolio. Als student Digital Experience Design creëer ik doordachte visuele ervaringen, van UX/UI-design en webdesign tot fotografie en 3D-design. Hieronder vind je een selectie van mijn projecten.",
+      "Welkom op mijn portfolio. Als student Digital Experience Design creëer ik doordachte visuele ervaringen, van UX/UI-design en webdesign tot fotografie en 3D-design. Hieronder vind je drie van mijn zeven projecten: een webshop met productfotografie voor BYSAPHIR, een 3D-merkwereld voor Sweet Cloud en een nieuw websiteontwerp voor Licht & Liefde.",
     "about.eyebrow": "Over mij",
     "about.text":
       "Mijn passie ligt bij design, creativiteit en digitale ervaringen. Ik vind het leuk om ideeën om te zetten in sterke visuele concepten, van <em class=\"hl-xd\">UX/UI en branding</em> tot <em class=\"hl-photo\">fotografie</em> en <em class=\"hl-3d\">3D</em>. Daarbij combineer ik graag creativiteit met technologie om projecten te maken die niet alleen mooi zijn, maar ook goed werken.",
@@ -415,6 +425,16 @@ const translations = {
   },
 
   fr: {
+    "faq.eyebrow": "FAQ",
+    "faq.title": "Questions fréquentes",
+    "faq.q1": "Qui est Amel Ahriga ?",
+    "faq.a1": "Je suis Amel Ahriga, étudiante en Digital Experience Design à Thomas More. Je conçois des sites web et des applications (UX/UI), je fais de la photographie de produits et je crée des univers 3D dans Blender. Je cherche un stage.",
+    "faq.q2": "Quels projets se trouvent dans ce portfolio ?",
+    "faq.a2": "Sept projets : BYSAPHIR.COM (photographie et Shopify pour une boutique de mode), Sweet Cloud (univers 3D pour un food truck de barbe à papa), Licht & Liefde (refonte d'un site web, projet de groupe), RevivaSport (site cliquable dans Figma), Projet NEXT (branding et design de site, projet de groupe), Habit Tracker (webapp mobile en HTML et CSS) et Soumy Gold (photographie de produits et branding pour du skincare).",
+    "faq.q3": "Avec quels outils je travaille ?",
+    "faq.a3": "Pour le design, j'utilise Figma. Pour l'image, je travaille avec Photoshop, Illustrator et Lightroom, et pour la 3D avec Blender. Je construis des sites avec HTML, CSS, JavaScript, Webflow et Shopify, et des applications avec React Native.",
+    "faq.q4": "Comment me contacter ?",
+    "faq.a4": "Envoie un mail à amel.ahriga2006@gmail.com ou un message sur LinkedIn. Les liens se trouvent en bas de cette page.",
     "footer.projects": "Tous les projets",
     "footer.allProjects": "Aperçu de tous mes projets",
     "projects.intro": "Un aperçu de tous mes projets en design UX/UI, webdesign, photographie et design 3D : de la recherche, des wireframes et des prototypes dans Figma à la photographie de produits et aux rendus 3D.",
@@ -629,7 +649,7 @@ const translations = {
     "home.eyebrow": "Portfolio",
     "home.subtitle": "Étudiante en Digital Experience Design",
     "home.intro":
-      "Bienvenue sur mon portfolio. En tant qu'étudiante en Digital Experience Design, je crée des expériences visuelles réfléchies, du design UX/UI et du webdesign à la photographie et au design 3D. Tu trouveras ci-dessous une sélection de mes projets.",
+      "Bienvenue sur mon portfolio. En tant qu'étudiante en Digital Experience Design, je crée des expériences visuelles réfléchies, du design UX/UI et du webdesign à la photographie et au design 3D. Ci-dessous, tu trouveras trois de mes sept projets : une boutique en ligne avec photographie de produits pour BYSAPHIR, un univers 3D pour Sweet Cloud et un nouveau design de site pour Licht & Liefde.",
     "about.eyebrow": "À propos",
     "about.text":
       "Ma passion, c'est le design, la créativité et les expériences digitales. J'aime transformer des idées en concepts visuels forts, de <em class=\"hl-xd\">l'UX/UI et du branding</em> à <em class=\"hl-photo\">la photographie</em> et <em class=\"hl-3d\">la 3D</em>. J'aime combiner créativité et technologie pour créer des projets qui ne sont pas seulement beaux, mais qui fonctionnent aussi bien.",
