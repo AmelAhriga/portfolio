@@ -3,6 +3,9 @@
 // data-i18n-aria (aria-label) to point to a key below.
 const translations = {
   nl: {
+    "newsletter.eyebrow": "NIEUWSBRIEF",
+    "newsletter.title": "Blijf op de hoogte",
+    "newsletter.text": "Af en toe een korte mail over mijn nieuwe projecten.",
     "faq.eyebrow": "FAQ",
     "faq.title": "Veelgestelde vragen",
     "faq.q1": "Wie is Amel Ahriga?",
@@ -425,6 +428,9 @@ const translations = {
   },
 
   fr: {
+    "newsletter.eyebrow": "NEWSLETTER",
+    "newsletter.title": "Restez informé",
+    "newsletter.text": "De temps en temps un court e-mail sur mes nouveaux projets.",
     "faq.eyebrow": "FAQ",
     "faq.title": "Questions fréquentes",
     "faq.q1": "Qui est Amel Ahriga ?",
