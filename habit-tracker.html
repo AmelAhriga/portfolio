@@ -94,7 +94,7 @@
         <a class="brand" href="/" data-open-home
           aria-label="Amel Ahriga, home"
         >
-          <span class="brand-name">Amel Ahriga</span>
+          <span>Amel Ahriga</span>
         </a>
         <div class="header-right">
           <nav
@@ -137,7 +137,7 @@
           class="project-detail section"
           data-project-view="habit-tracker"
         >
-          <a class="back-button" href="projects.html" data-back-to-projects
+          <a class="button button-back project-back" href="projects.html" data-back-to-projects
             data-i18n="common.back"
           >
             ← Terug
@@ -145,9 +145,7 @@
 
           <div class="detail-hero reveal is-visible">
             <div class="detail-copy">
-              <p class="eyebrow" data-i18n="common.projectDetail">
-                Projectdetail
-              </p>
+              <p class="tag tag-3d" data-i18n="row.habit-tracker.kind">Web app</p>
               <h1>Habit Tracker</h1>
               <p class="section-text" data-i18n="habit.lead">
                 Een mobiele webapp om dagelijkse gewoontes bij te houden,
@@ -155,7 +153,7 @@
               </p>
               <div class="hero-actions">
                 <a
-                  class="hero-button hero-button-primary"
+                  class="button button-primary"
                   href="https://habit-tracker-amel.vercel.app"
                   target="_blank"
                   rel="noopener"
@@ -163,11 +161,12 @@
                   <span data-i18n="common.viewLive">Bekijk de website</span>
                   <span aria-hidden="true">↗</span>
                 </a>
+                <a class="button button-ghost" href="#contact" data-cta="contact-hero" data-i18n="nav.contact">Contact</a>
               </div>
             </div>
             <div class="detail-image-frame">
               <img
-                src="image/habit-tracker.png"
+                src="image/habit-tracker.png" width="1440" height="1000"
                 alt="Het scherm Mijn taken van de Habit Tracker met een weekkalender, voortgangsbalk en vijf dagelijkse gewoontes."
                 data-i18n-alt="habit.alt"
               />
@@ -181,15 +180,15 @@
               </p>
               <h2 data-i18n="common.overview">Overzicht</h2>
             </div>
-            <div class="detail-meta-grid">
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.projectName">
+            <div class="info-grid">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.projectName">
                   Projectnaam
                 </p>
                 <p>Habit Tracker</p>
               </article>
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.shortDesc">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.shortDesc">
                   Korte beschrijving
                 </p>
                 <p data-i18n="habit.shortDesc">
@@ -197,12 +196,12 @@
                   weekkalender en een voortgangsbalk per gewoonte.
                 </p>
               </article>
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.role">Mijn rol</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.role">Mijn rol</p>
                 <p data-i18n="habit.role">Ontwerp en front-end development.</p>
               </article>
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.tools">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.tools">
                   Gebruikte tools
                 </p>
                 <p>HTML, CSS, Vercel</p>
@@ -215,16 +214,16 @@
               <p class="eyebrow" data-i18n="common.process">Proces</p>
               <h2 data-i18n="habit.processTitle">Van ontwerp tot code.</h2>
             </div>
-            <div class="process-grid">
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.idea">Idee / doel</p>
+            <div class="info-grid">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.idea">Idee / doel</p>
                 <p data-i18n="habit.idea">
                   Een eenvoudige app maken waarmee je in één oogopslag ziet
                   welke gewoontes je vandaag al gedaan hebt.
                 </p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.direction">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.direction">
                   Designrichting
                 </p>
                 <p data-i18n="habit.direction">
@@ -233,8 +232,8 @@
                   gewoonte.
                 </p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.creation">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.creation">
                   Creatie / productie
                 </p>
                 <p data-i18n="habit.creation">
@@ -243,8 +242,8 @@
                   en wandelen.
                 </p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.result">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.result">
                   Eindresultaat
                 </p>
                 <p data-i18n="habit.result">
@@ -260,7 +259,7 @@
               <p class="eyebrow" data-i18n="common.reflection">Reflectie</p>
               <h2 data-i18n="common.growth">Persoonlijke groei</h2>
             </div>
-            <div class="reflection-card">
+            <div class="info-card">
               <p data-i18n="habit.reflection">
                 Met dit project zette ik een ontwerp zelf om in HTML en CSS.
                 Ik leerde hoe belangrijk een duidelijke structuur en
@@ -269,6 +268,15 @@
               </p>
             </div>
           </div>
+
+          <a class="next-project" href="soumy-gold.html" data-cta="next-project">
+            <span class="next-project-copy">
+              <span class="eyebrow" data-i18n="common.nextProject">Volgend project</span>
+              <span class="next-project-title">Soumy Gold</span>
+              <span class="tag tag-photo" data-i18n="row.soumy-gold.kind">Fotografie</span>
+            </span>
+            <span class="next-project-arrow" aria-hidden="true">→</span>
+          </a>
         </section>
 
       </main>
@@ -276,23 +284,26 @@
       <footer class="site-footer section reveal" id="contact">
         <div class="contact-layout">
           <div class="contact-intro">
-            <p class="eyebrow" data-i18n="nav.contact">Contact</p>
-            <h2 data-i18n="footer.title">Laten we connecteren</h2>
+            <div class="section-heading">
+              <p class="eyebrow" data-i18n="nav.contact">Contact</p>
+              <h2 data-i18n="footer.title">Laten we connecteren</h2>
+            </div>
             <p class="footer-text" data-i18n="footer.internship">
               Ik ben student en op zoek naar een stage. Heb je een plek of een
               vraag? Stuur me gerust een mail.
             </p>
+            <a class="button button-primary" href="mailto:amel.ahriga2006@gmail.com" data-i18n="contact.sendMail">Stuur een mail</a>
           </div>
 
           <ul class="contact-list">
-            <li class="contact-row contact-row-mail">
+            <li class="contact-row">
               <span class="contact-label" data-i18n="contact.email">E-mail</span>
               <a class="contact-value" href="mailto:amel.ahriga2006@gmail.com"
                 >amel.ahriga2006@gmail.com</a
               >
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </li>
-            <li class="contact-row contact-row-github">
+            <li class="contact-row">
               <span class="contact-label">GitHub</span>
               <a
                 class="contact-value"
@@ -303,7 +314,7 @@
               >
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </li>
-            <li class="contact-row contact-row-linkedin">
+            <li class="contact-row">
               <span class="contact-label">LinkedIn</span>
               <a
                 class="contact-value"

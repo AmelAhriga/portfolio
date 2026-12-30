@@ -94,7 +94,7 @@
         <a class="brand" href="/" data-open-home
           aria-label="Amel Ahriga, home"
         >
-          <span class="brand-name">Amel Ahriga</span>
+          <span>Amel Ahriga</span>
         </a>
         <div class="header-right">
           <nav
@@ -137,7 +137,7 @@
           class="project-detail section"
           data-project-view="licht-en-liefde"
         >
-          <a class="back-button" href="projects.html" data-back-to-projects
+          <a class="button button-back project-back" href="projects.html" data-back-to-projects
             data-i18n="common.back"
           >
             ← Terug
@@ -145,20 +145,21 @@
 
           <div class="detail-hero reveal is-visible">
             <div class="detail-copy">
-              <p class="eyebrow" data-i18n="common.projectDetail">Projectdetail</p>
+              <p class="tag tag-xd" data-i18n="row.licht-en-liefde.kind">UI-design</p>
               <h1>Licht &amp; Liefde</h1>
               <p class="section-text" data-i18n="ll.lead">Een schoolopdracht in groep waarin we de website van Licht &amp; Liefde opnieuw ontwierpen.</p>
-              <p class="in-progress-note status-note">
+              <p class="in-progress-note">
                 <span class="in-progress-dot" aria-hidden="true"></span>
                 <span data-i18n="ll.note">Groepswerk voor school, niet in opdracht van Licht &amp; Liefde.</span>
               </p>
               <div class="hero-actions">
-                <a class="hero-button hero-button-primary" href="#prototype">
+                <a class="button button-primary" href="#prototype">
                   <span data-i18n="common.prototypeTitle">Klik zelf door het ontwerp.</span>
                   <span aria-hidden="true">↓</span>
                 </a>
+                <a class="button button-ghost" href="#contact" data-cta="contact-hero" data-i18n="nav.contact">Contact</a>
                 <a
-                  class="hero-button hero-button-ghost"
+                  class="button button-ghost"
                   href="https://www.figma.com/proto/BmdX1hwFQbO1dwaCABqiJA/Wireframe-Licht---Liefde?node-id=11-14&amp;page-id=0%3A1&amp;starting-point-node-id=11%3A14"
                   target="_blank"
                   rel="noopener"
@@ -170,7 +171,7 @@
             </div>
             <div class="detail-image-frame">
               <img
-                src="image/licht-en-liefde.jpg"
+                src="image/licht-en-liefde.jpg" width="1440" height="812"
                 alt="Homepage van het nieuwe Licht &amp; Liefde-ontwerp met de titel Autonomie boven hulp, een korte uitleg over het netwerk en een foto van een vrouw met een zonnebril."
                 data-i18n-alt="ll.alt"
               />
@@ -182,21 +183,21 @@
               <p class="eyebrow" data-i18n="common.projectIntro">Projectintro</p>
               <h2 data-i18n="common.overview">Overzicht</h2>
             </div>
-            <div class="detail-meta-grid">
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.projectName">Projectnaam</p>
+            <div class="info-grid">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.projectName">Projectnaam</p>
                 <p>Licht &amp; Liefde</p>
               </article>
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.shortDesc">Korte beschrijving</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.shortDesc">Korte beschrijving</p>
                 <p data-i18n="ll.shortDesc">Een herontwerp van de bestaande website, uitgewerkt als klikbaar prototype in Figma.</p>
               </article>
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.role">Mijn rol</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.role">Mijn rol</p>
                 <p data-i18n="ll.role">Groepswerk: samen ontwierpen we de nieuwe website en het prototype.</p>
               </article>
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.tools">Gebruikte tools</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.tools">Gebruikte tools</p>
                 <p>Figma</p>
               </article>
             </div>
@@ -231,12 +232,12 @@
             <div class="detail-gallery">
               <figure class="gallery-card gallery-visual gallery-span">
                 <img loading="lazy"
-                  src="image/licht-en-liefde-mindmap.jpg"
+                  src="image/licht-en-liefde-mindmap.jpg" width="1460" height="1162"
                   alt="Mindmap van de website van Licht &amp; Liefde met in het midden de homepage en daarrond alle pagina's, de digitale toegankelijkheid en het toegankelijkheidsteam met zijn diensten."
                   data-i18n-alt="ll.mmAlt"
                 />
                 <figcaption>
-                  <span data-i18n="ll.mmEyebrow">Analyse</span>
+                  <span class="eyebrow" data-i18n="ll.mmEyebrow">Analyse</span>
                   <p data-i18n="ll.mmCaption">Onze mindmap van de huidige website, met de onderdelen die we volgens de opdrachtgever moesten behouden.</p>
                 </figcaption>
               </figure>
@@ -252,12 +253,12 @@
             <div class="detail-gallery">
               <figure class="gallery-card gallery-visual gallery-span">
                 <img loading="lazy"
-                  src="image/licht-en-liefde-branding.jpg"
+                  src="image/licht-en-liefde-branding.jpg" width="1800" height="633"
                   alt="Brandingbord van Licht &amp; Liefde met notities, het logo, de vijf merkkleuren, de lettergroottes, het lettertype Inter, de knoppen en een WCAG-contrasttabel."
                   data-i18n-alt="ll.brandAlt"
                 />
                 <figcaption>
-                  <span data-i18n="ll.brandEyebrow">Branding</span>
+                  <span class="eyebrow" data-i18n="ll.brandEyebrow">Branding</span>
                   <p data-i18n="ll.brandCaption">Ons brandingbord in Figma: notities, logo, kleuren, typografie, knoppen en de contrastcheck.</p>
                 </figcaption>
               </figure>
@@ -271,21 +272,21 @@
               <p class="section-text" data-i18n="ll.goal">Licht &amp; Liefde ondersteunt blinde en slechtziende mensen. Onze nieuwe website moest daarom voor iedereen toegankelijk zijn: duidelijke structuur, leesbare teksten en een navigatie die je snel naar de juiste informatie brengt.</p>
             </div>
             <h3 class="detail-subtitle" data-i18n="ll.planLabel">Testplan</h3>
-            <div class="process-grid process-grid-plan">
-              <article class="process-card">
-                <p class="meta-label" data-i18n="ll.hypLabel">Hypothese</p>
+            <div class="info-grid">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="ll.hypLabel">Hypothese</p>
                 <p data-i18n="ll.hyp">De huidige structuur van de website sluit niet goed aan bij wat gebruikers verwachten. Met een nieuwe navigatiestructuur vinden ze informatie sneller en makkelijker terug.</p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="ll.questionsLabel">Onderzoeksvragen</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="ll.questionsLabel">Onderzoeksvragen</p>
                 <p data-i18n="ll.questions">Hoe groeperen gebruikers de informatie? Begrijpen ze de namen van de categorieën? Vinden ze snel wat ze zoeken? En welke onderdelen zijn onduidelijk?</p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="ll.methodLabel">Methode</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="ll.methodLabel">Methode</p>
                 <p data-i18n="ll.method">Een kwalitatief onderzoek met card sorting en een digitale gebruikerstest van de navigatie. Deelnemers dachten luidop terwijl ze taken uitvoerden, zoals info zoeken over een visuele beperking, vrijwilliger worden, workshops zoeken en contact opnemen.</p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="ll.participantsLabel">Deelnemers</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="ll.participantsLabel">Deelnemers</p>
                 <p data-i18n="ll.participants">Drie deelnemers tussen 18 en 65 jaar, één per teamlid, uit ons eigen netwerk. Vooraf deden we een oefentest om de timing en de flow te controleren.</p>
               </article>
             </div>
@@ -294,45 +295,54 @@
             <div class="detail-gallery">
               <figure class="gallery-card gallery-visual gallery-span">
                 <img loading="lazy"
-                  src="image/licht-en-liefde-cardsorting.jpg"
+                  src="image/licht-en-liefde-cardsorting.jpg" width="1400" height="1180"
                   alt="Card sorting in FigJam: bovenaan de losse kaartjes met de onderdelen van de website, onderaan de acht groepen die de testpersoon maakte."
                   data-i18n-alt="ll.csAlt"
                 />
                 <figcaption>
-                  <span data-i18n="ll.csLabel">Card sorting</span>
+                  <span class="eyebrow" data-i18n="ll.csLabel">Card sorting</span>
                   <p data-i18n="ll.csCaption">De card sorting in FigJam: de losse kaartjes bovenaan en de groepen die de testpersoon maakte onderaan.</p>
                 </figcaption>
               </figure>
             </div>
             <h3 class="detail-subtitle" data-i18n="ll.testLabel">Usertests</h3>
-            <div class="process-grid process-grid-3">
-              <article class="process-card">
-                <p class="meta-label" data-i18n="ll.testLabel">Usertests</p>
+            <div class="info-grid info-grid-3">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="ll.testLabel">Usertests</p>
                 <p data-i18n="ll.test">We testten ons ontwerp met drie gebruikers. Elke gebruiker kreeg dezelfde taken, zoals info vinden bij Hulp &amp; info, vrijwilliger worden, een activiteit zoeken, contact opnemen, doneren en de historiek vinden. We noteerden wat vlot ging en waar ze twijfelden.</p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="ll.findingsLabel">Wat we leerden</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="ll.findingsLabel">Wat we leerden</p>
                 <p data-i18n="ll.findings">De meeste categorieën waren duidelijk en contact, adres en doneren werden meteen gevonden. Maar 'Nieuws &amp; Events' was verwarrend naast 'Activiteiten', de workshops stonden op een onlogische plek en de historiek was moeilijk te vinden.</p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="ll.changesLabel">Wat we aanpasten</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="ll.changesLabel">Wat we aanpasten</p>
                 <p data-i18n="ll.changes">Op basis van de tests stelden we voor om de workshops onder Activiteiten te zetten, 'Nieuws &amp; Events' duidelijker te maken, nieuws hoger op de homepage te tonen, de historiek bereikbaar te maken via een dropdown en contact ook bovenaan in de navigatie te zetten.</p>
               </article>
             </div>
             <div class="detail-gallery">
               <figure class="gallery-card gallery-visual gallery-span">
                 <img loading="lazy"
-                  src="image/licht-en-liefde-usertests.jpg"
+                  src="image/licht-en-liefde-usertests.jpg" width="1800" height="759"
                   alt="Notities van de usertests met Xian, Gabriel en Imane: per taak wat de gebruiker deed, wat goed ging en welke feedback ze gaven."
                   data-i18n-alt="ll.usertestsAlt"
                 />
                 <figcaption>
-                  <span data-i18n="ll.testLabel">Usertests</span>
+                  <span class="eyebrow" data-i18n="ll.testLabel">Usertests</span>
                   <p data-i18n="ll.usertestsCaption">Onze notities van de drie usertests, per taak uitgeschreven.</p>
                 </figcaption>
               </figure>
             </div>
           </div>
+
+          <a class="next-project" href="next.html" data-cta="next-project">
+            <span class="next-project-copy">
+              <span class="eyebrow" data-i18n="common.nextProject">Volgend project</span>
+              <span class="next-project-title">Project NEXT</span>
+              <span class="tag tag-xd" data-i18n="row.next.kind">UI-design</span>
+            </span>
+            <span class="next-project-arrow" aria-hidden="true">→</span>
+          </a>
         </section>
 
       </main>
@@ -340,23 +350,26 @@
       <footer class="site-footer section reveal" id="contact">
         <div class="contact-layout">
           <div class="contact-intro">
-            <p class="eyebrow" data-i18n="nav.contact">Contact</p>
-            <h2 data-i18n="footer.title">Laten we connecteren</h2>
+            <div class="section-heading">
+              <p class="eyebrow" data-i18n="nav.contact">Contact</p>
+              <h2 data-i18n="footer.title">Laten we connecteren</h2>
+            </div>
             <p class="footer-text" data-i18n="footer.internship">
               Ik ben student en op zoek naar een stage. Heb je een plek of een
               vraag? Stuur me gerust een mail.
             </p>
+            <a class="button button-primary" href="mailto:amel.ahriga2006@gmail.com" data-i18n="contact.sendMail">Stuur een mail</a>
           </div>
 
           <ul class="contact-list">
-            <li class="contact-row contact-row-mail">
+            <li class="contact-row">
               <span class="contact-label" data-i18n="contact.email">E-mail</span>
               <a class="contact-value" href="mailto:amel.ahriga2006@gmail.com"
                 >amel.ahriga2006@gmail.com</a
               >
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </li>
-            <li class="contact-row contact-row-github">
+            <li class="contact-row">
               <span class="contact-label">GitHub</span>
               <a
                 class="contact-value"
@@ -367,7 +380,7 @@
               >
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </li>
-            <li class="contact-row contact-row-linkedin">
+            <li class="contact-row">
               <span class="contact-label">LinkedIn</span>
               <a
                 class="contact-value"

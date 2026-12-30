@@ -94,7 +94,7 @@
         <a class="brand" href="/" data-open-home
           aria-label="Amel Ahriga, home"
         >
-          <span class="brand-name">Amel Ahriga</span>
+          <span>Amel Ahriga</span>
         </a>
         <div class="header-right">
           <nav
@@ -137,7 +137,7 @@
           class="project-detail section"
           data-project-view="soumy-gold"
         >
-          <a class="back-button" href="projects.html" data-back-to-projects
+          <a class="button button-back project-back" href="projects.html" data-back-to-projects
             data-i18n="common.back"
           >
             ← Terug
@@ -145,19 +145,20 @@
 
           <div class="detail-hero reveal is-visible">
             <div class="detail-copy">
-              <p class="eyebrow" data-i18n="common.projectDetail">
-                Projectdetail
-              </p>
+              <p class="tag tag-photo" data-i18n="row.soumy-gold.kind">Fotografie</p>
               <h1>Soumy Gold</h1>
               <p class="section-text" data-i18n="gold.lead">
                 Een brandingproject rond skincare dat luxe beelden,
                 zorgvuldige styling en een zachtere, premium visuele richting
                 verkent.
               </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#contact" data-cta="contact-hero" data-i18n="nav.contact">Contact</a>
+              </div>
             </div>
             <div class="detail-image-frame">
               <img
-                src="image/soumy-gold.jpg"
+                src="image/soumy-gold.jpg" width="1800" height="1090"
                 alt="Soumy Gold-skincareverpakking gefotografeerd op zachte witte stof."
                 data-i18n-alt="card.gold.alt"
               />
@@ -171,15 +172,15 @@
               </p>
               <h2 data-i18n="common.overview">Overzicht</h2>
             </div>
-            <div class="detail-meta-grid">
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.projectName">
+            <div class="info-grid">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.projectName">
                   Projectnaam
                 </p>
                 <p>Soumy Gold</p>
               </article>
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.shortDesc">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.shortDesc">
                   Korte beschrijving
                 </p>
                 <p data-i18n="gold.shortDesc">
@@ -187,15 +188,15 @@
                   en creative direction.
                 </p>
               </article>
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.role">Mijn rol</p>
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.role">Mijn rol</p>
                 <p data-i18n="gold.role">
                   Fotograaf, merkdenker en creative director voor de visuele
                   identiteit van het project.
                 </p>
               </article>
-              <article class="detail-meta-card">
-                <p class="meta-label" data-i18n="common.tools">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.tools">
                   Gebruikte tools
                 </p>
                 <p data-i18n="gold.tools">
@@ -212,16 +213,16 @@
                 Een luxe skincaregevoel opbouwen.
               </h2>
             </div>
-            <div class="process-grid">
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.idea">Idee / doel</p>
+            <div class="info-grid">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.idea">Idee / doel</p>
                 <p data-i18n="gold.idea">
                   Een skincareconcept creëren dat rustig, premium en
                   zorgvuldig gemaakt aanvoelt via beeld en branding.
                 </p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.research">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.research">
                   Onderzoek / inspiratie
                 </p>
                 <p data-i18n="gold.research">
@@ -229,8 +230,8 @@
                   en zachte visuele werelden die kwaliteit en zorg uitstralen.
                 </p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.direction">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.direction">
                   Designrichting
                 </p>
                 <p data-i18n="gold.direction">
@@ -238,8 +239,8 @@
                   strakke compositie en een elegantere, beautygerichte sfeer.
                 </p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.creation">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.creation">
                   Creatie / productie
                 </p>
                 <p data-i18n="gold.creation">
@@ -247,8 +248,8 @@
                   creative direction om een luxe visuele stijl vorm te geven.
                 </p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.result">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.result">
                   Eindresultaat
                 </p>
                 <p data-i18n="gold.result">
@@ -257,8 +258,8 @@
                   uitstraling.
                 </p>
               </article>
-              <article class="process-card">
-                <p class="meta-label" data-i18n="common.learned">
+              <article class="info-card">
+                <p class="info-card-label" data-i18n="common.learned">
                   Wat ik geleerd heb
                 </p>
                 <p data-i18n="gold.learned">
@@ -277,15 +278,15 @@
             </div>
             <div class="detail-gallery detail-gallery-soumy">
               <figure
-                class="gallery-card gallery-visual gallery-visual-tall gallery-visual-contained"
+                class="gallery-card gallery-visual gallery-visual-contained"
               >
                 <img loading="lazy"
-                  src="image/soumy-gold-moodboard.jpg"
+                  src="image/soumy-gold-moodboard.jpg" width="1760" height="974"
                   alt="Inspiratiebord voor Soumy Gold met minimalistische skincarereferenties en strakke productfotografie."
                   data-i18n-alt="gold.moodboardAlt"
                 />
                 <figcaption>
-                  <span data-i18n="common.moodboard">Moodboard / inspiratie</span>
+                  <span class="eyebrow" data-i18n="common.moodboard">Moodboard / inspiratie</span>
                   <p data-i18n="gold.moodboard">
                     Ik zocht minimalistische inspiratie omdat de klant een
                     strakke en verfijnde visuele stijl voor het merk wilde.
@@ -293,7 +294,7 @@
                 </figcaption>
               </figure>
               <figure
-                class="gallery-card gallery-visual gallery-visual-tall gallery-visual-contained"
+                class="gallery-card gallery-visual gallery-visual-contained"
               >
                 <img loading="lazy"
                   src="image/soumy-gold-progress.png"
@@ -301,7 +302,7 @@
                   data-i18n-alt="gold.wipAlt"
                 />
                 <figcaption>
-                  <span data-i18n="common.wip">Work in progress</span>
+                  <span class="eyebrow" data-i18n="common.wip">Work in progress</span>
                   <p data-i18n="gold.wip">
                     Voordat ik de Soumy Gold-producten begon te fotograferen,
                     toonde ik de klant eerst skincaretestbeelden om te zien of
@@ -310,14 +311,14 @@
                   </p>
                 </figcaption>
               </figure>
-              <figure class="gallery-card gallery-visual gallery-visual-featured">
+              <figure class="gallery-card gallery-visual">
                 <img loading="lazy"
-                  src="image/soumy-gold.jpg"
+                  src="image/soumy-gold.jpg" width="1800" height="1090"
                   alt="Eindbeeld van Soumy Gold-skincare."
                   data-i18n-alt="gold.finalAlt"
                 />
                 <figcaption>
-                  <span data-i18n="common.finalVisual">Eindbeeld</span>
+                  <span class="eyebrow" data-i18n="common.finalVisual">Eindbeeld</span>
                   <p data-i18n="gold.final">
                     Dit beeld toont de uiteindelijke richting die voor Soumy
                     Gold werd gecreëerd. Ik werkte aan de fotografie, de
@@ -339,7 +340,7 @@
               <p class="eyebrow" data-i18n="common.reflection">Reflectie</p>
               <h2 data-i18n="common.growth">Persoonlijke groei</h2>
             </div>
-            <div class="reflection-card">
+            <div class="info-card">
               <p data-i18n="gold.reflection">
                 Het moeilijkste aan dit project was een luxe gevoel creëren
                 zonder de beelden te ingewikkeld te maken. Ik leerde meer
@@ -350,6 +351,15 @@
               </p>
             </div>
           </div>
+
+          <a class="next-project" href="bysaphir.html" data-cta="next-project">
+            <span class="next-project-copy">
+              <span class="eyebrow" data-i18n="common.nextProject">Volgend project</span>
+              <span class="next-project-title">BYSAPHIR.COM</span>
+              <span class="tag tag-photo" data-i18n="row.bysaphir.kind">Fotografie · Web</span>
+            </span>
+            <span class="next-project-arrow" aria-hidden="true">→</span>
+          </a>
         </section>
 
       </main>
@@ -357,23 +367,26 @@
       <footer class="site-footer section reveal" id="contact">
         <div class="contact-layout">
           <div class="contact-intro">
-            <p class="eyebrow" data-i18n="nav.contact">Contact</p>
-            <h2 data-i18n="footer.title">Laten we connecteren</h2>
+            <div class="section-heading">
+              <p class="eyebrow" data-i18n="nav.contact">Contact</p>
+              <h2 data-i18n="footer.title">Laten we connecteren</h2>
+            </div>
             <p class="footer-text" data-i18n="footer.internship">
               Ik ben student en op zoek naar een stage. Heb je een plek of een
               vraag? Stuur me gerust een mail.
             </p>
+            <a class="button button-primary" href="mailto:amel.ahriga2006@gmail.com" data-i18n="contact.sendMail">Stuur een mail</a>
           </div>
 
           <ul class="contact-list">
-            <li class="contact-row contact-row-mail">
+            <li class="contact-row">
               <span class="contact-label" data-i18n="contact.email">E-mail</span>
               <a class="contact-value" href="mailto:amel.ahriga2006@gmail.com"
                 >amel.ahriga2006@gmail.com</a
               >
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </li>
-            <li class="contact-row contact-row-github">
+            <li class="contact-row">
               <span class="contact-label">GitHub</span>
               <a
                 class="contact-value"
@@ -384,7 +397,7 @@
               >
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </li>
-            <li class="contact-row contact-row-linkedin">
+            <li class="contact-row">
               <span class="contact-label">LinkedIn</span>
               <a
                 class="contact-value"

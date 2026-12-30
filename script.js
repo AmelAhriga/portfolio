@@ -137,6 +137,41 @@ document.querySelectorAll("[data-site-proto]").forEach((proto) => {
 });
 
 // ---------------------------------------------------------------------------
+// Newsletter: send the form to Brevo and show the answer on the page. Brevo
+// then mails a link to confirm (double opt-in).
+// ---------------------------------------------------------------------------
+document.querySelectorAll("[data-newsletter]").forEach((form) => {
+  const status = form.querySelector("[data-newsletter-status]");
+  const button = form.querySelector('button[type="submit"]');
+
+  const showStatus = (key) => {
+    // data-i18n keeps the message right when the visitor switches language.
+    status.dataset.i18n = key;
+    status.textContent =
+      translations[document.documentElement.lang]?.[key] ?? translations.nl[key];
+  };
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    button.disabled = true;
+    try {
+      const response = await fetch(`${form.action}?isAjax=1`, {
+        method: "POST",
+        body: new FormData(form),
+      });
+      const result = await response.json();
+      if (!result.success) throw new Error(result.message);
+      form.reset();
+      showStatus("newsletter.success");
+    } catch (error) {
+      showStatus("newsletter.error");
+    } finally {
+      button.disabled = false;
+    }
+  });
+});
+
+// ---------------------------------------------------------------------------
 // Contact: current year in the footer.
 // ---------------------------------------------------------------------------
 document.querySelectorAll("[data-year]").forEach((el) => {

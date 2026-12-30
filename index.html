@@ -137,7 +137,7 @@
         <a class="brand" href="/" data-open-home
           aria-label="Amel Ahriga, home"
         >
-          <span class="brand-name">Amel Ahriga</span>
+          <span>Amel Ahriga</span>
         </a>
         <div class="header-right">
           <nav
@@ -177,24 +177,24 @@
       <main id="top">
         <!-- ========================= HOME ========================= -->
         <div class="portfolio-home" data-home-view>
-          <section class="hero" data-hero data-role="designer">
+          <section class="hero">
             <div class="hero-copy">
-              <button class="hero-status" type="button" data-scroll-to="contact">
+              <button class="button button-back" type="button" data-scroll-to="contact">
                 <span data-i18n="hero.status">Op zoek naar een stage</span>
                 <span class="hero-status-arrow" aria-hidden="true">→</span>
               </button>
-              <p class="eyebrow hero-eyebrow" data-i18n="home.subtitle">
+              <p class="eyebrow" data-i18n="home.subtitle">
                 Student Digital Experience Design
               </p>
               <h1 class="hero-title">Amel Ahriga</h1>
 
 
-              <p class="intro hero-intro" data-i18n="home.intro">
+              <p class="intro" data-i18n="home.intro">
                 Welkom op mijn portfolio. Als student Digital Experience Design creëer ik doordachte visuele ervaringen, van UX/UI-design en webdesign tot fotografie en 3D-design. Hieronder vind je drie van mijn zeven projecten: een webshop met productfotografie voor BYSAPHIR, een 3D-merkwereld voor Sweet Cloud en een nieuw websiteontwerp voor Licht &amp; Liefde.
               </p>
               <div class="hero-actions">
                 <button
-                  class="hero-button hero-button-primary"
+                  class="button button-primary"
                   type="button"
                   data-scroll-to="projects"
                 >
@@ -202,7 +202,7 @@
                   <span aria-hidden="true">→</span>
                 </button>
                 <button
-                  class="hero-button hero-button-ghost"
+                  class="button button-ghost"
                   type="button"
                   data-scroll-to="contact"
                   data-i18n="nav.contact"
@@ -261,7 +261,7 @@
           </section>
 
           <section
-            class="section categories projects"
+            class="section"
             id="projects"
             aria-label="Projecten"
             data-i18n-aria="work.aria"
@@ -277,10 +277,10 @@
             </div>
 
             <div class="project-tiles">
-              <a class="project-tile project-tile-photo reveal" href="bysaphir.html">
+              <a class="project-tile reveal" href="bysaphir.html">
                 <div class="project-tile-media">
                   <img
-                    src="image/bysaphir.jpg"
+                    src="image/bysaphir.jpg" width="1800" height="1067"
                     alt="Homepage van de BYSAPHIR-website met navigatie, hero-tekst en productfotografie."
                     data-i18n-alt="card.saphir.xd.alt"
                     loading="lazy"
@@ -288,15 +288,15 @@
                 </div>
                 <p class="project-tile-meta">
                   <span>01</span>
-                  <span data-i18n="row.bysaphir.kind">Fotografie · Web</span>
+                  <span class="tag tag-photo" data-i18n="row.bysaphir.kind">Fotografie · Web</span>
                 </p>
                 <h3 class="project-tile-title">BYSAPHIR.COM</h3>
                 <p class="project-tile-text" data-i18n="row.bysaphir.text">Fotografie, websiteontwerp en productbeheer voor een modewebshop.</p>
               </a>
-              <a class="project-tile project-tile-3d reveal" href="sweet-cloud.html">
+              <a class="project-tile reveal" href="sweet-cloud.html">
                 <div class="project-tile-media">
                   <img
-                    src="image/sweet-cloud-3d.jpg"
+                    src="image/sweet-cloud-3d.jpg" width="1920" height="1080"
                     alt="3D-render van de Sweet Cloud-truck met vegan suikerspin, roze branding, krukken en tafels."
                     data-i18n-alt="card.cloud.alt"
                     loading="lazy"
@@ -304,15 +304,15 @@
                 </div>
                 <p class="project-tile-meta">
                   <span>03</span>
-                  <span data-i18n="row.sweet-cloud.kind">3D</span>
+                  <span class="tag tag-3d" data-i18n="row.sweet-cloud.kind">3D</span>
                 </p>
                 <h3 class="project-tile-title">Sweet Cloud</h3>
                 <p class="project-tile-text" data-i18n="row.sweet-cloud.text">Een merkwereld voor een vegan suikerspin-foodtruck, in 3D.</p>
               </a>
-              <a class="project-tile project-tile-xd reveal" href="licht-en-liefde.html">
+              <a class="project-tile reveal" href="licht-en-liefde.html">
                 <div class="project-tile-media">
                   <img
-                    src="image/licht-en-liefde.jpg"
+                    src="image/licht-en-liefde.jpg" width="1440" height="812"
                     alt="Homepage van het nieuwe Licht &amp; Liefde-ontwerp met de titel Autonomie boven hulp, een korte uitleg over het netwerk en een foto van een vrouw met een zonnebril."
                     data-i18n-alt="ll.alt"
                     loading="lazy"
@@ -320,21 +320,21 @@
                 </div>
                 <p class="project-tile-meta">
                   <span>04</span>
-                  <span data-i18n="row.licht-en-liefde.kind">UI-design</span>
+                  <span class="tag tag-xd" data-i18n="row.licht-en-liefde.kind">UI-design</span>
                 </p>
                 <h3 class="project-tile-title">Licht &amp; Liefde</h3>
                 <p class="project-tile-text" data-i18n="row.licht-en-liefde.text">Een nieuw ontwerp voor de website van Licht &amp; Liefde, als groepswerk.</p>
               </a>
             </div>
             <div class="project-tiles-more">
-              <a class="hero-button hero-button-ghost" href="projects.html">
+              <a class="button button-ghost" href="projects.html">
                 <span data-i18n="work.viewAll">Bekijk al mijn projecten</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
           </section>
 
-          <section class="section skills reveal" id="skills">
+          <section class="section reveal" id="skills">
             <div class="section-heading">
               <p class="eyebrow" data-i18n="skills.eyebrow">Vaardigheden</p>
               <h2 data-i18n="skills.title">Tools en sterktes</h2>
@@ -344,50 +344,50 @@
               aria-label="Lijst met vaardigheden"
               data-i18n-aria="skills.aria"
             >
-              <article class="skill-card skill-card-design reveal" style="--i: 0">
+              <article class="skill-card reveal">
                 <span class="skill-card-bg" aria-hidden="true">01</span>
                 <p class="skill-card-num">01</p>
                 <h3 data-i18n="skills.design">Design</h3>
-                <p data-i18n="skills.designText">Van onderzoek en wireframes tot een doordacht, gebruiksvriendelijk eindontwerp.</p>
+                <p class="skill-card-text" data-i18n="skills.designText">Van onderzoek en wireframes tot een doordacht, gebruiksvriendelijk eindontwerp.</p>
                 <ul class="skill-chips">
-                  <li style="--n: 0">Figma</li>
-                  <li style="--n: 1">UX/UI</li>
-                  <li style="--n: 2" data-i18n="skills.wireframe">Wireframes</li>
-                  <li style="--n: 3" data-i18n="skills.prototype">Prototypes</li>
-                  <li style="--n: 4" data-i18n="skills.ucd">User-Centered Design</li>
-                  <li style="--n: 5" data-i18n="tag.branding">Branding</li>
+                  <li class="tag">Figma</li>
+                  <li class="tag">UX/UI</li>
+                  <li class="tag" data-i18n="skills.wireframe">Wireframes</li>
+                  <li class="tag" data-i18n="skills.prototype">Prototypes</li>
+                  <li class="tag" data-i18n="skills.ucd">User-Centered Design</li>
+                  <li class="tag" data-i18n="tag.branding">Branding</li>
                 </ul>
               </article>
-              <article class="skill-card skill-card-dev reveal" style="--i: 1">
+              <article class="skill-card skill-card-dev reveal">
                 <span class="skill-card-bg" aria-hidden="true">02</span>
                 <p class="skill-card-num">02</p>
                 <h3 data-i18n="skills.dev">Development</h3>
-                <p data-i18n="skills.devText">Ontwerpen omzetten naar werkende websites en apps.</p>
+                <p class="skill-card-text" data-i18n="skills.devText">Ontwerpen omzetten naar werkende websites en apps.</p>
                 <ul class="skill-chips">
-                  <li style="--n: 0">HTML</li>
-                  <li style="--n: 1">CSS</li>
-                  <li style="--n: 2">JavaScript</li>
-                  <li style="--n: 3">Webflow</li>
-                  <li style="--n: 4">React Native</li>
-                  <li style="--n: 5">Shopify</li>
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">Webflow</li>
+                  <li class="tag">React Native</li>
+                  <li class="tag">Shopify</li>
                 </ul>
               </article>
-              <article class="skill-card skill-card-visual reveal" style="--i: 2">
+              <article class="skill-card skill-card-visual reveal">
                 <span class="skill-card-bg" aria-hidden="true">03</span>
                 <p class="skill-card-num">03</p>
                 <h3 data-i18n="skills.visual">Beeld &amp; 3D</h3>
-                <p data-i18n="skills.visualText">Beelden en 3D-werelden die een merk tot leven brengen.</p>
+                <p class="skill-card-text" data-i18n="skills.visualText">Beelden en 3D-werelden die een merk tot leven brengen.</p>
                 <ul class="skill-chips">
-                  <li style="--n: 0">Photoshop</li>
-                  <li style="--n: 1">Illustrator</li>
-                  <li style="--n: 2" data-i18n="cat.photo">Fotografie</li>
-                  <li style="--n: 3">Lightroom</li>
-                  <li style="--n: 4">Blender</li>
+                  <li class="tag">Photoshop</li>
+                  <li class="tag">Illustrator</li>
+                  <li class="tag" data-i18n="cat.photo">Fotografie</li>
+                  <li class="tag">Lightroom</li>
+                  <li class="tag">Blender</li>
                 </ul>
               </article>
             </div>
           </section>
-          <section class="section faq reveal" id="faq">
+          <section class="section reveal" id="faq">
             <div class="section-heading">
               <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
               <h2 data-i18n="faq.title">Veelgestelde vragen</h2>
@@ -412,23 +412,43 @@
             </div>
           </section>
 
-          <section class="section nieuwsbrief reveal" id="nieuwsbrief">
-            <div class="section-heading">
-              <p class="eyebrow" data-i18n="newsletter.eyebrow">NIEUWSBRIEF</p>
-              <h2 data-i18n="newsletter.title">Blijf op de hoogte</h2>
-              <p data-i18n="newsletter.text">Af en toe een korte mail over mijn nieuwe projecten.</p>
+          <section class="section reveal" id="nieuwsbrief">
+            <div class="newsletter-layout">
+              <div class="section-heading">
+                <p class="eyebrow" data-i18n="newsletter.eyebrow">NIEUWSBRIEF</p>
+                <h2 data-i18n="newsletter.title">Blijf op de hoogte</h2>
+                <p class="section-text" data-i18n="newsletter.text">Af en toe een korte mail over mijn nieuwe projecten.</p>
+              </div>
+              <!-- Goes to Brevo (double opt-in). Field names must stay the same as in the Brevo form. -->
+              <form
+                class="newsletter-form"
+                method="post"
+                action="https://f676509c.sibforms.com/serve/MUIFADt3IrGyuZ0PuFLeSMSn_f8w2W4TktQ1IskDrue3Sqjj8OHnCC_fXQYNzdtJFMxILlWd0yFZAAlEW78JrKRYFj1AcjwFZa5WQRuu3V-rHvTtAUBPQsUYINXmH2aF4FAg4_cdm74P4E8KR-ayv2YvXZPZkBjeh_HAq2qcFf4YhR7mXybpEG7DLO8PlUiZ9XckxFaUUzUtTzn2jQ=="
+                data-newsletter
+              >
+                <div class="field">
+                  <label for="newsletter-name" data-i18n="newsletter.name">Je voornaam</label>
+                  <input id="newsletter-name" name="FIRSTNAME" type="text" maxlength="200" autocomplete="given-name" required>
+                </div>
+                <div class="field">
+                  <label for="newsletter-email" data-i18n="newsletter.email">Je e-mailadres</label>
+                  <input id="newsletter-email" name="EMAIL" type="email" autocomplete="email" required>
+                </div>
+                <label class="field-check">
+                  <input name="OPT_IN" type="checkbox" value="1" required>
+                  <span data-i18n="newsletter.consent">Ik wil de nieuwsbrief van Amel Ahriga per e-mail ontvangen.</span>
+                </label>
+                <!-- Trap for bots: must stay empty -->
+                <input class="field-trap" name="email_address_check" type="text" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <input name="locale" type="hidden" value="en">
+                <button class="button button-primary" type="submit" data-i18n="newsletter.submit">Inschrijven</button>
+                <p class="newsletter-status" role="status" data-newsletter-status></p>
+                <p class="newsletter-note">
+                  <span data-i18n="newsletter.privacy">Ik gebruik Brevo om je gegevens (voornaam en e-mailadres) te bewaren en de nieuwsbrief te versturen. Je gegevens worden alleen hiervoor gebruikt en niet doorgegeven. Je kan je altijd uitschrijven via de link onderaan elke nieuwsbrief.</span>
+                  <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener" data-i18n="newsletter.privacyLink">Privacybeleid van Brevo</a>
+                </p>
+              </form>
             </div>
-            <iframe
-              id="nieuwsbrief-form"
-              title="Inschrijfformulier nieuwsbrief"
-              width="540"
-              height="620"
-              src="https://f676509c.sibforms.com/serve/MUIFADt3IrGyuZ0PuFLeSMSn_f8w2W4TktQ1IskDrue3Sqjj8OHnCC_fXQYNzdtJFMxILlWd0yFZAAlEW78JrKRYFj1AcjwFZa5WQRuu3V-rHvTtAUBPQsUYINXmH2aF4FAg4_cdm74P4E8KR-ayv2YvXZPZkBjeh_HAq2qcFf4YhR7mXybpEG7DLO8PlUiZ9XckxFaUUzUtTzn2jQ=="
-              frameborder="0"
-              scrolling="auto"
-              loading="lazy"
-              style="display:block;margin:0 auto;max-width:100%;border:0;"
-            ></iframe>
           </section>
         </div>
 
@@ -437,23 +457,26 @@
       <footer class="site-footer section reveal" id="contact">
         <div class="contact-layout">
           <div class="contact-intro">
-            <p class="eyebrow" data-i18n="nav.contact">Contact</p>
-            <h2 data-i18n="footer.title">Laten we connecteren</h2>
+            <div class="section-heading">
+              <p class="eyebrow" data-i18n="nav.contact">Contact</p>
+              <h2 data-i18n="footer.title">Laten we connecteren</h2>
+            </div>
             <p class="footer-text" data-i18n="footer.internship">
               Ik ben student en op zoek naar een stage. Heb je een plek of een
               vraag? Stuur me gerust een mail.
             </p>
+            <a class="button button-primary" href="mailto:amel.ahriga2006@gmail.com" data-i18n="contact.sendMail">Stuur een mail</a>
           </div>
 
           <ul class="contact-list">
-            <li class="contact-row contact-row-mail">
+            <li class="contact-row">
               <span class="contact-label" data-i18n="contact.email">E-mail</span>
               <a class="contact-value" href="mailto:amel.ahriga2006@gmail.com"
                 >amel.ahriga2006@gmail.com</a
               >
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </li>
-            <li class="contact-row contact-row-github">
+            <li class="contact-row">
               <span class="contact-label">GitHub</span>
               <a
                 class="contact-value"
@@ -464,7 +487,7 @@
               >
               <span class="contact-arrow" aria-hidden="true">↗</span>
             </li>
-            <li class="contact-row contact-row-linkedin">
+            <li class="contact-row">
               <span class="contact-label">LinkedIn</span>
               <a
                 class="contact-value"
