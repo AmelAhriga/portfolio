@@ -179,6 +179,38 @@ document.querySelectorAll("[data-year]").forEach((el) => {
 });
 
 // ---------------------------------------------------------------------------
+// Cookie notice: shown until the visitor chooses, and again through the
+// "Cookies" button in the footer. The choice itself is handled in consent.js.
+// ---------------------------------------------------------------------------
+const cookieNotice = document.createElement("section");
+cookieNotice.className = "cookie-notice";
+cookieNotice.dataset.i18nAria = "cookies.title";
+cookieNotice.hidden = cookieConsent.get() !== null;
+cookieNotice.innerHTML = `
+  <p class="cookie-notice-title" data-i18n="cookies.title"></p>
+  <p class="cookie-notice-text" data-i18n="cookies.text"></p>
+  <div class="cookie-notice-actions">
+    <button class="button button-ghost" type="button" data-cookie-choice="denied" data-i18n="cookies.decline"></button>
+    <button class="button button-ghost" type="button" data-cookie-choice="granted" data-i18n="cookies.accept"></button>
+  </div>`;
+siteHeader.after(cookieNotice);
+
+cookieNotice.querySelectorAll("[data-cookie-choice]").forEach((button) => {
+  button.addEventListener("click", () => {
+    cookieNotice.hidden = true;
+    cookieConsent.save(button.dataset.cookieChoice);
+  });
+});
+
+document.querySelectorAll("[data-cookie-settings]").forEach((button) => {
+  button.addEventListener("click", () => {
+    cookieNotice.hidden = false;
+    // On a phone the notice is at the top of the page: focus scrolls to it.
+    cookieNotice.querySelector("button").focus();
+  });
+});
+
+// ---------------------------------------------------------------------------
 // Language switcher (NL is the main language, FR is optional).
 // ---------------------------------------------------------------------------
 const supportedLanguages = ["nl", "fr"];

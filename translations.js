@@ -435,6 +435,12 @@ const translations = {
     "contact.email": "E-mail",
     "footer.top": "Terug naar boven ↑",
     "footer.title": "Laten we connecteren",
+    "cookies.title": "Mag ik cookies gebruiken?",
+    "cookies.text":
+      "Met Google Analytics, Microsoft Clarity en Contentsquare zie ik hoe bezoekers mijn portfolio gebruiken. Zo kan ik het verbeteren. Je kan je keuze altijd aanpassen onderaan de pagina.",
+    "cookies.decline": "Weigeren",
+    "cookies.accept": "Akkoord",
+    "cookies.settings": "Cookies",
   },
 
   fr: {
@@ -871,6 +877,12 @@ const translations = {
     "contact.email": "E-mail",
     "footer.top": "Retour en haut ↑",
     "footer.title": "Restons en contact",
+    "cookies.title": "Puis-je utiliser des cookies ?",
+    "cookies.text":
+      "Avec Google Analytics, Microsoft Clarity et Contentsquare, je vois comment les visiteurs utilisent mon portfolio. Cela m'aide à l'améliorer. Vous pouvez changer d'avis à tout moment en bas de la page.",
+    "cookies.decline": "Refuser",
+    "cookies.accept": "Accepter",
+    "cookies.settings": "Cookies",
   },
 
 };
